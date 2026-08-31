@@ -1,0 +1,21 @@
+# Live session credentials - never commit
+cookie*.ini
+cookie*.txt
+
+# Large PostgreSQL pg_dump snapshot archives
+*.dump
+*.part
+
+# Saved admin HTML (may contain sensitive URLs / backup IDs)
+downloadlinks*.txt
+
+# Extracted signups CSVs (bulky derived data, may contain member PII)
+signuptables/
+*.csv.partial
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Local notes / chat transcripts (may contain sensitive content)
+*.docx
