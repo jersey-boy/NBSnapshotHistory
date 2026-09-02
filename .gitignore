@@ -19,3 +19,7 @@ __pycache__/
 
 # Local notes / chat transcripts (may contain sensitive content)
 *.docx
+
+# Donation / revenue transaction exports (sensitive financial data)
+donations/
+*.xlsx

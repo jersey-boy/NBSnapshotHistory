@@ -5,7 +5,7 @@
   to a per-snapshot CSV, then drop the database.
 
 .DESCRIPTION
-  For each nationbuilder-snapshot-*.dump in the project directory:
+  For each nationbuilder-snapshot-*.dump in the snapshots\ subdirectory:
     1. Create a temporary database (unique name per snapshot).
     2. Pre-create the schemas/extension the signups table depends on
        (nbuild_democratsabroad, shared_extensions + hstore).
@@ -27,7 +27,8 @@ param(
     [string]$PgBin   = "C:\Program Files\PostgreSQL\16\bin",
     [string]$PgUser  = "postgres",
     [string]$PgHost  = "localhost",
-    [string]$OutDir  = "signuptables",
+    [string]$OutDir      = "signuptables",
+    [string]$SnapshotDir = "snapshots",
     [string]$Schema  = "nbuild_democratsabroad",
     [string]$Table   = "signups",
     [int]   $Limit   = 0   # 0 = all; otherwise process only the first N snapshots
@@ -53,7 +54,11 @@ if (-not $root) { $root = (Get-Location).Path }
 $outPath = Join-Path $root $OutDir
 New-Item -ItemType Directory -Force -Path $outPath | Out-Null
 
-$dumps = Get-ChildItem -Path $root -Filter "nationbuilder-snapshot-*.dump" | Sort-Object Name
+# Snapshots live in a subdirectory (default: snapshots\). Fall back to the
+# project root for backward compatibility if the subdirectory is absent.
+$snapPath = Join-Path $root $SnapshotDir
+if (-not (Test-Path $snapPath)) { $snapPath = $root }
+$dumps = Get-ChildItem -Path $snapPath -Filter "nationbuilder-snapshot-*.dump" | Sort-Object Name
 if ($Limit -gt 0) { $dumps = $dumps | Select-Object -First $Limit }
 
 Write-Host ("Found {0} snapshot(s) to process." -f $dumps.Count)

@@ -16,6 +16,10 @@ from datetime import date, timedelta
 from nb_backups import parse_rows
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Listing HTML lives in downloadlinks\; fall back to root for older layouts.
+LINKS_DIR = os.path.join(HERE, "downloadlinks")
+if not os.path.isdir(LINKS_DIR):
+    LINKS_DIR = HERE
 DATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
 
 # Known source-date typos (literal -> corrected), mirroring the download tools.
@@ -58,7 +62,7 @@ def iso_weeks_between(start, end):
 
 
 def main():
-    files = sorted(glob.glob(os.path.join(HERE, "downloadlinks*.txt")))
+    files = sorted(glob.glob(os.path.join(LINKS_DIR, "downloadlinks*.txt")))
     covered = {}  # (isoyear, isoweek) -> list of dates
     all_dates = []
     per_file = {}

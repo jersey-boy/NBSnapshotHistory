@@ -20,7 +20,7 @@ import sys
 
 from nb_backups import BASE_URL, parse_rows
 
-HTML_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "downloadlinks2026.txt")
+HTML_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "downloadlinks", "downloadlinks2026.txt")
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Comment must contain this phrase (case-insensitive) to be selected.

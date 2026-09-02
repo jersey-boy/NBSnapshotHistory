@@ -21,6 +21,10 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CSV_DIR = os.path.join(HERE, "signuptables")
+# Snapshots live in snapshots\; fall back to the project root for older layouts.
+SNAPSHOT_DIR = os.path.join(HERE, "snapshots")
+if not os.path.isdir(SNAPSHOT_DIR):
+    SNAPSHOT_DIR = HERE
 
 # Allow very large fields (profile text, hstore custom_values, etc.).
 csv.field_size_limit(1 << 30)
@@ -40,7 +44,7 @@ def csv_suffixes():
 
 def dump_suffixes():
     out = set()
-    for path in glob.glob(os.path.join(HERE, "nationbuilder-snapshot-*.dump")):
+    for path in glob.glob(os.path.join(SNAPSHOT_DIR, "nationbuilder-snapshot-*.dump")):
         m = DUMP_RE.match(os.path.basename(path))
         if m:
             out.add(m.group(1))
