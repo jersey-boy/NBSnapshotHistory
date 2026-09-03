@@ -72,10 +72,15 @@ that already exist on disk.
 5. **`analyze_shari.py`** — ad-hoc investigation helper
    - Lists rows by requester to scope gap-filling. Retained for reference.
 
-6. **`extract_signups.ps1`** — per-snapshot single-table extractor
+6. **`extract_signups.py`** — per-snapshot single-table extractor (cross-platform)
    - Loops over every `nationbuilder-snapshot-*.dump`, restores only the
      `signups` table into a throwaway database, exports it to a per-date CSV in
      `signuptables/`, then drops the database. See "Extraction pipeline" below.
+   - Drives the PostgreSQL CLIs (`createdb`, `pg_restore`, `psql`, `dropdb`) via
+     `subprocess`, resolving them from `PATH` or from a `--pg-bin` directory, so
+     it runs on macOS, Linux, and Windows.
+   - `extract_signups.ps1` is the original Windows-only PowerShell version,
+     retained for reference; the Python script is the supported implementation.
 
 7. **`verify_signups_csvs.py`** — read-only CSV verifier
    - Confirms one CSV per dump, consistent headers, and reports row-count
@@ -140,7 +145,7 @@ tool, and `(iso_week, date, time, row, corrected_date)` for gap filling.
 - Post-run checks (performed via shell) count files, confirm no `.part` files
   remain, sum total size, and validate the magic bytes.
 
-## Extraction pipeline (`extract_signups.ps1`)
+## Extraction pipeline (`extract_signups.py`)
 
 The extractor turns each archived snapshot into a per-date CSV of the `signups`
 table without ever holding more than one restored table on disk.
@@ -168,12 +173,18 @@ Key facts discovered during bring-up and encoded in the script:
 - **hstore dependency.** `signups.custom_values` has type
   `shared_extensions.hstore`; the `shared_extensions` schema and the `hstore`
   extension must exist first, or the CREATE TABLE fails.
-- **UTF-8 on Windows.** `psql` defaults to WIN1252 on Windows and aborts on
-  4-byte UTF-8 (emoji in member data). The script sets
-  `PGCLIENTENCODING=UTF8`.
-- **stderr is not failure.** Native tools emit NOTICEs to stderr; the script
-  runs with `ErrorActionPreference = Continue` and checks `$LASTEXITCODE`
-  (plus `ON_ERROR_STOP=1` for psql) to detect real failures.
+- **Forced UTF-8 client encoding.** `psql` can default to a non-UTF-8 encoding
+  (e.g. WIN1252 on Windows) and abort on 4-byte UTF-8 (emoji in member data).
+  The extractor sets `PGCLIENTENCODING=UTF8` on every platform.
+- **stderr is not failure.** Native tools emit NOTICEs to stderr; the extractor
+  does not treat stderr as fatal. It checks each command's exit code (with
+  `ON_ERROR_STOP=1` for psql) and validates the restore via a row count.
+- **PostgreSQL major version.** NationBuilder dumps are produced by a newer
+  server, so restoring them requires a matching-or-newer `pg_restore`
+  (PostgreSQL 16 for the current dumps). On a Mac with both `postgresql@14` and
+  `postgresql@16` installed, point `--pg-bin` at the pg16 bin directory
+  (`/opt/homebrew/opt/postgresql@16/bin`) and run against a pg16 server; the
+  older `pg_restore` refuses archives from a newer server version.
 - **Validation via row count.** Rather than parsing `pg_restore` warnings, the
   script confirms success by counting rows in the restored table.
 
@@ -202,9 +213,12 @@ of their record, not as extra rows).
 - **Selective restore into a throwaway DB** over full restore or in-place data
   archive: restores only the `signups` table (~6s/file) and drops the database
   immediately, so peak disk stays low while still allowing normal SQL export.
-- **PowerShell for the extractor** over Python: the pipeline is a thin
-  orchestration of the Windows PostgreSQL CLIs (`createdb`, `pg_restore`,
-  `psql`, `dropdb`), which PowerShell drives directly without extra deps.
+- **Python `subprocess` for the extractor** over PowerShell: the pipeline is a
+  thin orchestration of the PostgreSQL CLIs (`createdb`, `pg_restore`, `psql`,
+  `dropdb`). The original `extract_signups.ps1` hard-coded the Windows binary
+  paths and `.exe` names; `extract_signups.py` drives the same tools through
+  `subprocess`, resolving them from `PATH` (or a `--pg-bin` directory), so the
+  project runs unchanged on macOS, Linux, and Windows with no extra deps.
 
 ## Limitations
 

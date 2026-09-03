@@ -17,9 +17,16 @@ signuptables/
 __pycache__/
 *.pyc
 
+# macOS filesystem cruft (AppleDouble sidecars on exFAT/FAT, Finder metadata)
+._*
+.DS_Store
+
 # Local notes / chat transcripts (may contain sensitive content)
 *.docx
 
 # Donation / revenue transaction exports (sensitive financial data)
 donations/
 *.xlsx
+
+# Donor-match output (derived member PII + financial data)
+donor_match*.csv

@@ -87,6 +87,20 @@
   - Verified selections and coverage output unchanged after refactor.
   - _Requirements: 1.1-1.4_
 
+- [x] 12b. Make the toolchain cross-platform for macOS
+  - Ported `extract_signups.ps1` to `extract_signups.py`, driving the
+    PostgreSQL CLIs via `subprocess` (resolved from `PATH` or `--pg-bin`), so
+    extraction runs on macOS/Linux/Windows. Kept `PGCLIENTENCODING=UTF8`,
+    resumable `.partial` rename + skip-existing, validate-via-row-count, and
+    drop-DB-in-`finally` with a final summary.
+  - Documented the PostgreSQL 16 requirement for restoring the current dumps
+    (use the Homebrew `postgresql@16` bin via `--pg-bin`; pg14 cannot read
+    newer archives). Verified the full restore -> CSV export -> drop pipeline
+    end to end against a throwaway pg16 server.
+  - Added macOS filesystem cruft (`._*`, `.DS_Store`) to `.gitignore` and
+    removed the AppleDouble sidecar files created on the exFAT drive.
+  - _Requirements: 9.*, 10.*_
+
 ## Follow-up tasks (not yet implemented)
 
 - [ ] 13. Add an automated post-download verifier for dumps
