@@ -86,6 +86,12 @@ that already exist on disk.
    - Confirms one CSV per dump, consistent headers, and reports row-count
      statistics across all extracted CSVs.
 
+8. **`donor_match.py`** — donation-to-member country matcher
+   - Reads the donations workbook, matches each transaction to the closest-dated
+     `signups` snapshot, pulls `membership_country` from the member's
+     `custom_values` hstore, converts the code to a country name, and writes
+     `donor_match.csv`. See "Donor matching pipeline" below.
+
 ## Data model
 
 A parsed row is:
@@ -136,8 +142,11 @@ tool, and `(iso_week, date, time, row, corrected_date)` for gap filling.
 - The session cookie is supplied by the operator and treated as a live
   credential. It is read from a file (`cookie2026.ini`), a CLI argument, or the
   `NB_COOKIE` environment variable.
-- The cookie file, `.dump` archives, `.part` files, and listing HTML are all
-  git-ignored.
+- The cookie file is git-ignored (a live credential), as are the two large data
+  directories `signuptables/` and `snapshots/` and transient build/OS artifacts.
+  The rest of the project (code, docs, `downloadlinks/`, `donations/`,
+  `donor_match.csv`) is tracked so it travels with the private repository; see
+  "Portability and machine migration" below.
 
 ## Verification
 
@@ -198,6 +207,75 @@ A read-only Python check that confirms exactly one CSV per dump, that all CSVs
 share the same column header, and that reports per-file and total data-row
 counts (using the `csv` module so quoted embedded newlines are counted as part
 of their record, not as extra rows).
+
+## Donor matching pipeline (`donor_match.py`)
+
+The matcher enriches each donation transaction with the donor's membership
+country as recorded in the snapshot nearest the donation date.
+
+```
+build a date-sorted index of signuptables/signups-YYYY-MM-DD[-HHMM].csv
+read donations/24to26_donationstrial.xlsx:
+    for each transaction row:
+        skip if NB Donor ID is blank
+        donation date = Date cell with the time element removed
+        choose the signups CSV whose date is closest (ties -> earlier)
+        group the donor id under that chosen file
+for each chosen snapshot file (parsed at most once):
+    scan for the wanted donor ids; for a match, read membership_country
+    from the custom_values hstore
+write donor_match.csv:
+    donation date, nb donor id, amount, country_from_donation_file,
+    country_from_signup, snapshot_file
+```
+
+Key design points:
+
+- **Closest-snapshot selection.** Each donation is matched to the snapshot with
+  the smallest absolute day difference from the donation date; ties resolve to
+  the earlier snapshot. The chosen filename is recorded in `snapshot_file`.
+- **Two-pass, parse-each-file-once.** The signups CSVs total ~29 GB, so the
+  matcher groups all donor ids by their chosen snapshot and parses each needed
+  file only once, extracting the heavy `custom_values` hstore only for rows
+  whose id is actually wanted (stopping early once all are found).
+- **hstore parsing.** `membership_country` is pulled from the serialized
+  `"key"=>"value"` hstore text with a regex that respects `\"` / `\\` escapes.
+- **Code-to-name conversion.** `membership_country` is a numeric code specific
+  to the Democrats Abroad nation (no name is stored in the data and no public
+  NationBuilder table was verifiable). The `COUNTRY_CODES` table was derived and
+  verified from this project's own data: each donation's known donor-country
+  name paired with the matched member's code produced an unambiguous mapping for
+  every code present. Unknown codes are emitted as `country code <n> (unknown)`
+  rather than guessed, and the run prints any unmapped codes so the table can be
+  extended.
+- **Three distinct outcomes for `country_from_signup`:** a resolved country
+  name; `id not found in signup` when the donor id is absent from the chosen
+  snapshot; and blank when the member exists but has no `membership_country`
+  set.
+- **Dependency.** Reading the `.xlsx` requires `openpyxl`.
+
+## Portability and machine migration
+
+The project was built on Windows and is now cross-platform. The extractor drives
+the PostgreSQL CLIs via `subprocess`, resolving them from `PATH` or a `--pg-bin`
+directory, so no Windows-specific paths remain (`extract_signups.ps1` is kept
+for reference only).
+
+Moving to another machine:
+
+- **Code and small data** travel in the private git repository (code, specs,
+  `README.md`, `downloadlinks/`, `donations/`, `donor_match.csv`).
+- **The two large data directories** (`signuptables/` ~29 GB, `snapshots/`) are
+  git-ignored and copied directly (external drive or `rsync`), because
+  individual signups CSVs exceed GitHub's 100 MB per-file limit.
+- **The session cookie** is copied manually (git-ignored credential).
+- **Dependencies** on the new machine: `requests` and `openpyxl` (pip), plus
+  PostgreSQL 16 for the extractor.
+- **exFAT caveat.** On an exFAT/FAT volume, macOS writes AppleDouble `._*`
+  sidecar files everywhere, including inside `.git/objects/`, which can corrupt
+  a push (observed as HTTP 400). The fix is `find .git -name '._*' -delete`
+  before retrying; `.gitignore` already excludes `._*` from the working tree.
+  The README documents this.
 
 ## Design decisions and trade-offs
 

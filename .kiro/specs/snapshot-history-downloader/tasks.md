@@ -99,7 +99,32 @@
     end to end against a throwaway pg16 server.
   - Added macOS filesystem cruft (`._*`, `.DS_Store`) to `.gitignore` and
     removed the AppleDouble sidecar files created on the exFAT drive.
-  - _Requirements: 9.*, 10.*_
+  - _Requirements: 9.*, 10.*, 12.1, 12.2_
+
+- [x] 12c. Implement donation-to-member country matching (`donor_match.py`)
+  - Read `donations/24to26_donationstrial.xlsx`; skip blank donor ids; strip the
+    time from the donation date; capture amount and the donation record's own
+    donor country (`country_from_donation_file`).
+  - Match each transaction to the closest-dated signups snapshot (ties -> earlier)
+    and record the snapshot filename; parse each needed CSV once, extracting
+    `membership_country` from the `custom_values` hstore only for wanted ids.
+  - Convert codes to names via a `COUNTRY_CODES` table derived and verified from
+    the project's own data; emit `country code <n> (unknown)` for unmapped codes
+    and `id not found in signup` when the donor id is absent from the snapshot.
+  - Write `donor_match.csv` (`donation date, nb donor id, amount,
+    country_from_donation_file, country_from_signup, snapshot_file`). Verified
+    end to end: 1,934 rows, all codes in this dataset mapped, counts reconcile.
+  - _Requirements: 11.1-11.7_
+
+- [x] 12d. Add README and finalize repo portability
+  - Rewrote `.gitignore` to ignore only the cookie, the two large data dirs
+    (`signuptables/`, `snapshots/`), and transient build/OS artifacts; began
+    tracking `downloadlinks/`, `donations/`, `donor_match.csv`, and the `*.docx`
+    notes so they travel in the private repo.
+  - Added `README.md` covering the tools, usage, dependencies (`requests`,
+    `openpyxl`, PostgreSQL 16), and machine-migration steps, including the exFAT
+    AppleDouble/`.git` push-corruption fix.
+  - _Requirements: 8.1-8.4, 12.3, 12.4_
 
 ## Follow-up tasks (not yet implemented)
 

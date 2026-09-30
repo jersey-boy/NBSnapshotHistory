@@ -142,13 +142,25 @@ as complete as the source data allows.
 
 ### Requirement 8: Local-archive hygiene
 
-**User Story:** As an operator, I want sensitive and bulky files kept out of
-version control, so that credentials and large binaries are not committed.
+**User Story:** As an operator, I want credentials and the bulkiest binaries
+kept out of version control, while still letting the rest of the project travel
+in a private repository, so that secrets and oversized data are never committed
+but the code and small supporting data move together.
 
 #### Acceptance Criteria
 
-1. THE repository SHALL ignore session cookie files, `.dump` archives, `.part`
-   temporary files, saved listing HTML, and extracted CSV output.
+1. THE repository SHALL ignore session cookie files (`cookie*.ini` /
+   `cookie*.txt`), because they are live credentials.
+2. THE repository SHALL ignore the two large data directories `signuptables/`
+   and `snapshots/`, because their contents exceed GitHub's per-file limit and
+   are far too large for a repository.
+3. THE repository SHALL ignore transient build and OS artifacts
+   (`__pycache__/`, `*.pyc`, `*.csv.partial`, `*.part`, macOS `._*` AppleDouble
+   files, `.DS_Store`).
+4. THE repository SHALL track the remaining project files, including the saved
+   listing HTML (`downloadlinks/`), the donation workbooks (`donations/`), the
+   donor-match output (`donor_match.csv`), and the notes/transcripts
+   (`*.docx`), so the project can be moved between machines via the repo.
 
 ### Requirement 9: Per-snapshot single-table extraction
 
@@ -168,8 +180,9 @@ databases around.
 3. WHEN exporting THEN the system SHALL write the full table to
    `signuptables/signups-<suffix>.csv` with a header row, where `<suffix>`
    is the snapshot's date (and time, when the source filename carries one).
-4. WHEN exporting on Windows THEN the system SHALL force UTF-8 client encoding so
-   that 4-byte characters (e.g. emoji) are preserved rather than failing.
+4. WHEN exporting THEN the system SHALL force UTF-8 client encoding (on every
+   platform) so that 4-byte characters (e.g. emoji) are preserved rather than
+   failing.
 5. WHILE exporting THE system SHALL write to a temporary file and rename it to
    the final CSV only on success.
 6. WHEN a target CSV already exists THEN the system SHALL skip that snapshot so
@@ -190,3 +203,57 @@ complete and consistent, so that I trust the derived dataset.
    all CSVs share the same column set, reporting any mismatch.
 3. WHEN verifying THEN the system SHALL report per-file and total data-row
    counts, honoring quoted embedded newlines.
+
+### Requirement 11: Donation-to-member country matching
+
+**User Story:** As an operator, I want to enrich each donation transaction with
+the donor's membership country as recorded in the snapshot closest to the
+donation date, so that I can analyze donations by member country over time.
+
+#### Acceptance Criteria
+
+1. WHEN reading the donations workbook
+   (`donations/24to26_donationstrial.xlsx`) THEN the system SHALL, for each
+   transaction, take the donation date (with the time element removed), the NB
+   Donor ID, the amount, and the donation record's own donor country.
+2. IF a transaction's NB Donor ID is blank THEN the system SHALL skip that
+   transaction.
+3. WHEN matching a transaction THEN the system SHALL select the `signups`
+   snapshot whose date is closest to the donation date, resolving ties to the
+   earlier snapshot, and record that snapshot's filename.
+4. WHEN a matching snapshot is chosen THEN the system SHALL find the row whose
+   `id` equals the NB Donor ID and read the `membership_country` value from
+   that row's `custom_values` hstore.
+5. WHEN a `membership_country` code is found THEN the system SHALL convert it to
+   a country name using a verified code-to-name table, emitting
+   `country code <n> (unknown)` for any code not in the table rather than
+   guessing a name.
+6. IF the NB Donor ID is not present in the chosen snapshot THEN the system
+   SHALL record `id not found in signup` for the member country; IF the member
+   is present but has no `membership_country` THEN the field SHALL be left
+   blank.
+7. WHEN complete THEN the system SHALL write `donor_match.csv` with the columns
+   `donation date, nb donor id, amount, country_from_donation_file,
+   country_from_signup, snapshot_file`, and report matched/unmatched counts and
+   any unmapped country codes.
+
+### Requirement 12: Cross-platform operation and portability
+
+**User Story:** As an operator, I want the toolchain to run on macOS, Linux, and
+Windows and to move cleanly between machines, so that the project is not tied to
+the original Windows environment.
+
+#### Acceptance Criteria
+
+1. WHEN running the extractor on any supported OS THEN the system SHALL resolve
+   the PostgreSQL command-line tools from `PATH` or from an operator-supplied
+   `--pg-bin` directory, without hard-coded platform-specific paths.
+2. WHEN restoring dumps produced by a newer PostgreSQL server THEN the system
+   SHALL use a matching-or-newer `pg_restore` (PostgreSQL 16 for the current
+   dumps), which the operator selects via `--pg-bin`.
+3. THE repository SHALL include a README documenting the tools, their usage, the
+   dependencies, and the steps to move the project (including the separately
+   copied large data folders and the cookie) to another machine.
+4. WHERE the working copy lives on an exFAT/FAT volume THE documentation SHALL
+   describe clearing macOS AppleDouble (`._*`) files, including from `.git/`,
+   to recover from a corrupted push.
