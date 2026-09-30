@@ -256,26 +256,48 @@ Key design points:
 
 ## Portability and machine migration
 
-The project was built on Windows and is now cross-platform. The extractor drives
-the PostgreSQL CLIs via `subprocess`, resolving them from `PATH` or a `--pg-bin`
-directory, so no Windows-specific paths remain (`extract_signups.ps1` is kept
-for reference only).
+The project was originally built on Windows, ported to macOS, and is now
+cross-platform. The extractor drives the PostgreSQL CLIs via `subprocess`,
+resolving them from `PATH` or a `--pg-bin` directory, so no OS-specific paths
+are baked in (`extract_signups.ps1` is kept for reference only).
 
-Moving to another machine:
+Moving to another machine (any OS):
 
 - **Code and small data** travel in the private git repository (code, specs,
   `README.md`, `downloadlinks/`, `donations/`, `donor_match.csv`).
 - **The two large data directories** (`signuptables/` ~29 GB, `snapshots/`) are
-  git-ignored and copied directly (external drive or `rsync`), because
-  individual signups CSVs exceed GitHub's 100 MB per-file limit.
+  git-ignored and copied directly (external drive, `rsync`, or `robocopy`),
+  because individual signups CSVs exceed GitHub's 100 MB per-file limit.
 - **The session cookie** is copied manually (git-ignored credential).
 - **Dependencies** on the new machine: `requests` and `openpyxl` (pip), plus
   PostgreSQL 16 for the extractor.
-- **exFAT caveat.** On an exFAT/FAT volume, macOS writes AppleDouble `._*`
-  sidecar files everywhere, including inside `.git/objects/`, which can corrupt
-  a push (observed as HTTP 400). The fix is `find .git -name '._*' -delete`
-  before retrying; `.gitignore` already excludes `._*` from the working tree.
-  The README documents this.
+- **exFAT caveat (macOS only).** When the working copy is on an exFAT/FAT volume
+  *and* accessed from macOS, macOS writes AppleDouble `._*` sidecar files
+  everywhere, including inside `.git/objects/`, which can corrupt a push
+  (observed as HTTP 400). The fix is `find .git -name '._*' -delete` before
+  retrying; `.gitignore` already excludes `._*` from the working tree. Windows
+  does not create these files.
+
+### Migrating to Windows (current target)
+
+The next host is a Windows machine. The Python tools run unchanged; the
+differences are environmental, and are documented in the README's
+"Running on Windows" section:
+
+- **Python command** is `python` / the `py` launcher rather than `python3`.
+- **PostgreSQL 16** comes from the EnterpriseDB installer, not Homebrew; its
+  client tools live at `C:\Program Files\PostgreSQL\16\bin`, which is the value
+  to pass to `--pg-bin`. The installer runs the server as a Windows service, so
+  no manual server start is needed.
+- **The PowerShell extractor** (`extract_signups.ps1`) is native to Windows and
+  still works there; `extract_signups.py` remains the supported implementation
+  and behaves identically. Either is acceptable on Windows.
+- **Large-folder copy** uses `robocopy` (or File Explorer) in place of `rsync`.
+- **Pre-existing `._*` files** carried over from macOS on the shared drive can
+  be removed once on Windows with a PowerShell one-liner (Windows itself never
+  creates them); the git push-corruption issue does not occur on Windows.
+- **Line endings**: the scripts and CSVs are text; git's normal LF/CRLF handling
+  is fine and any checkout CRLF warning is harmless.
 
 ## Design decisions and trade-offs
 
