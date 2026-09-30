@@ -129,13 +129,59 @@ are emitted as `country code <n> (unknown)` rather than guessed.
    For extraction, install PostgreSQL 16 (e.g. `brew install postgresql@16`)
    and start a server before running `extract_signups.py`.
 
-### exFAT drive note
+### exFAT drive note (macOS only)
 
-If the project lives on an exFAT/FAT external drive, macOS scatters AppleDouble
-`._*` sidecar files everywhere, including inside `.git/`. These are ignored by
-`.gitignore`, but ones written into `.git/objects/` can corrupt a push
-(HTTP 400). If a git push fails on such a drive, clear them and retry:
+This applies only while working on macOS. If the project lives on an exFAT/FAT
+external drive, macOS scatters AppleDouble `._*` sidecar files everywhere,
+including inside `.git/`. These are ignored by `.gitignore`, but ones written
+into `.git/objects/` can corrupt a push (HTTP 400). If a git push fails on a Mac
+using such a drive, clear them and retry:
 
 ```bash
 find .git -name '._*' -delete
 ```
+
+Windows does not create these files (see the Windows section for a one-time
+cleanup of any left over from macOS).
+
+## Running on Windows
+
+The project is cross-platform; a few things differ on Windows.
+
+- **Python command.** Use `python` (or the `py` launcher) instead of `python3`:
+  ```powershell
+  python -m pip install requests openpyxl
+  python donor_match.py
+  ```
+
+- **PostgreSQL 16.** There is no Homebrew. Install PostgreSQL 16 from the
+  EnterpriseDB installer; its client tools land in something like
+  `C:\Program Files\PostgreSQL\16\bin`. Pass that as `--pg-bin`:
+  ```powershell
+  $env:PGPASSWORD = "<postgres-password>"
+  python extract_signups.py --pg-bin "C:\Program Files\PostgreSQL\16\bin"
+  ```
+  The EnterpriseDB installer sets up and starts the server as a Windows service,
+  so no manual `pg_ctl start` is needed.
+
+- **PowerShell extractor.** `extract_signups.ps1` is the original Windows
+  extractor and still works there, but `extract_signups.py` is the supported
+  version and behaves identically. Either is fine on Windows.
+
+- **Large data folders.** Copy `snapshots/` and `signuptables/` over with
+  `robocopy` (or File Explorer / the external drive) instead of `rsync`:
+  ```powershell
+  robocopy E:\NBSnapshotHistory\signuptables .\signuptables /E
+  ```
+
+- **Line endings.** These are plain Python scripts and CSVs; let git handle
+  line endings normally. Do not run them through an editor that rewrites LF to
+  CRLF in bulk. If git warns about CRLF on checkout, it is harmless here.
+
+- **AppleDouble `._*` files.** Windows does not create these, so the push
+  corruption issue above is macOS-only. But if the external drive already
+  carries `._*` files from macOS, remove them once on Windows:
+  ```powershell
+  Get-ChildItem -Recurse -Force -Filter "._*" | Remove-Item -Force
+  ```
+  (Run from the project root; `.gitignore` already keeps them untracked.)
