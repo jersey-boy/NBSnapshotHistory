@@ -1,32 +1,18 @@
-# Live session credentials - never commit
+# Live session credentials - never commit (active NationBuilder session cookie)
 cookie*.ini
 cookie*.txt
 
-# Large PostgreSQL pg_dump snapshot archives
-*.dump
-*.part
-
-# Saved admin HTML (may contain sensitive URLs / backup IDs)
-downloadlinks*.txt
-
-# Extracted signups CSVs (bulky derived data, may contain member PII)
+# Large data directories - too big for GitHub (100MB/file limit); move these
+# between machines by copying the folders directly, not via the repo.
 signuptables/
-*.csv.partial
+snapshots/
 
-# Python bytecode cache
+# Transient build / cache artifacts
 __pycache__/
 *.pyc
+*.csv.partial
+*.part
 
 # macOS filesystem cruft (AppleDouble sidecars on exFAT/FAT, Finder metadata)
 ._*
 .DS_Store
-
-# Local notes / chat transcripts (may contain sensitive content)
-*.docx
-
-# Donation / revenue transaction exports (sensitive financial data)
-donations/
-*.xlsx
-
-# Donor-match output (derived member PII + financial data)
-donor_match*.csv

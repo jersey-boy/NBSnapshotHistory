@@ -1,0 +1,891 @@
+<div class="table-container"><div class="table-responsive"><table class="table table-hover"><caption class="sr-only">Snapshots</caption><thead><tr><th></th><th>Requester</th><th>File</th><th><span class="translation_missing" title="translation missing: en.views.admin.backups.index.comment">Comment</span></th><th>Requested</th><th>Finished</th><th>Restored</th><th></th></tr></thead><tbody><tr>        <td></td>
+        <td>Julie Goldberg</td>
+        <td>
+            2.72 GB
+              (<a href="/admin/backups/6a8efa56b795ef04488ae646/download">download</a>)
+</td>        <td></td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Aug 26, 2026 at 10:38am EDT"> 23 hours ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Aug 26, 2026 at 10:48am EDT"> 22 hours ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a8efa56b795ef04488ae646">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.71 GB
+              (<a href="/admin/backups/6a87f773699a89045d154b3e/download">download</a>)
+</td>        <td>2026-08-21 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Aug 21, 2026 at 3:00am EDT">6 days ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Aug 21, 2026 at 3:10am EDT">6 days ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a87f773699a89045d154b3e">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.71 GB
+              (<a href="/admin/backups/6a7ed77ae0b9810596df7a63/download">download</a>)
+</td>        <td>2026-08-14 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Aug 14, 2026 at 4:53am EDT">13 days ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Aug 14, 2026 at 5:03am EDT">13 days ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a7ed77ae0b9810596df7a63">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.7 GB
+              (<a href="/admin/backups/6a7588d549fe8705534af91c/download">download</a>)
+</td>        <td>2026-08-07 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Aug 7, 2026 at 3:27am EDT">20 days ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Aug 7, 2026 at 3:37am EDT">20 days ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a7588d549fe8705534af91c">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.7 GB
+              (<a href="/admin/backups/6a6f30e1d1e87a05d0926dea/download">download</a>)
+</td>        <td>pre-phonetool run snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Aug 2, 2026 at 7:58am EDT">25 days ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Aug 2, 2026 at 8:08am EDT">25 days ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a6f30e1d1e87a05d0926dea">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.7 GB
+              (<a href="/admin/backups/6a6c4a4fc6fba7069502a219/download">download</a>)
+</td>        <td>2026-07-31 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jul 31, 2026 at 3:10am EDT">27 days ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jul 31, 2026 at 3:19am EDT">27 days ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a6c4a4fc6fba7069502a219">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.7 GB
+              (<a href="/admin/backups/6a6311a10df22f04ce053f13/download">download</a>)
+</td>        <td>2026-07-24 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jul 24, 2026 at 3:17am EDT"> 1 month ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jul 24, 2026 at 3:28am EDT"> 1 month ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a6311a10df22f04ce053f13">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.69 GB
+              (<a href="/admin/backups/6a5c4f3969711b04a2cacc7e/download">download</a>)
+</td>        <td>2026-07-19 weekly snapshot (delayed)</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jul 19, 2026 at 12:14am EDT"> 1 month ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jul 19, 2026 at 12:24am EDT"> 1 month ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a5c4f3969711b04a2cacc7e">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.69 GB
+              (<a href="/admin/backups/6a50b9aabf1185069dadf02c/download">download</a>)
+</td>        <td>2026-07-10 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jul 10, 2026 at 5:21am EDT"> 2 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jul 10, 2026 at 5:31am EDT"> 2 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a50b9aabf1185069dadf02c">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.68 GB
+              (<a href="/admin/backups/6a475c019c0a8a06bd700672/download">download</a>)
+</td>        <td>2026-07-03 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jul 3, 2026 at 2:51am EDT"> 2 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jul 3, 2026 at 3:01am EDT"> 2 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a475c019c0a8a06bd700672">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.68 GB
+              (<a href="/admin/backups/6a3e23081f9299060bd0755a/download">download</a>)
+</td>        <td>2026-06-26 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jun 26, 2026 at 2:58am EDT">2 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jun 26, 2026 at 3:08am EDT">2 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a3e23081f9299060bd0755a">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.67 GB
+              (<a href="/admin/backups/6a34e9bfd6104d04725ad13b/download">download</a>)
+</td>        <td>2026-06-19 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jun 19, 2026 at 3:03am EDT">2 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jun 19, 2026 at 3:13am EDT">2 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a34e9bfd6104d04725ad13b">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.67 GB
+              (<a href="/admin/backups/6a2bab4c320b8304226f09aa/download">download</a>)
+</td>        <td>2026-06-12 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jun 12, 2026 at 2:46am EDT">3 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jun 12, 2026 at 2:56am EDT">3 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a2bab4c320b8304226f09aa">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.66 GB
+              (<a href="/admin/backups/6a2272ebabb9570539cfd5dc/download">download</a>)
+</td>        <td>2026-06-05 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jun 5, 2026 at 2:55am EDT">3 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jun 5, 2026 at 3:07am EDT">3 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a2272ebabb9570539cfd5dc">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.66 GB
+              (<a href="/admin/backups/6a1982ce5467b6052c13c9a7/download">download</a>)
+</td>        <td>2026-05-29 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 29, 2026 at 8:13am EDT">3 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="May 29, 2026 at 8:24am EDT">3 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a1982ce5467b6052c13c9a7">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.65 GB
+              (<a href="/admin/backups/6a1001034d5df606101969c4/download">download</a>)
+</td>        <td>2026-05-22 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 22, 2026 at 3:08am EDT">3 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="May 22, 2026 at 3:18am EDT">3 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a1001034d5df606101969c4">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.65 GB
+              (<a href="/admin/backups/6a0765509c7b21065c538e25/download">download</a>)
+</td>        <td>2026-05-15 weekly snapshot 2nd try</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 15, 2026 at 2:26pm EDT">3 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="May 15, 2026 at 2:38pm EDT">3 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a0765509c7b21065c538e25">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            Something went wrong. Please contact NationBuilder support.
+</td>        <td>2026-05-15 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 15, 2026 at 1:14pm EDT">3 months ago</span>
+</td>        <td></td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6a075492c6c085055cc5dc06">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.64 GB
+              (<a href="/admin/backups/69fd8741a052d8049e28d0dc/download">download</a>)
+</td>        <td>2026-05-08 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 8, 2026 at 2:48am EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="May 8, 2026 at 3:00am EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69fd8741a052d8049e28d0dc">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.63 GB
+              (<a href="/admin/backups/69f44d728e2727053c309a7d/download">download</a>)
+</td>        <td>2026-05-01 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="May 1, 2026 at 2:51am EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="May 1, 2026 at 3:02am EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69f44d728e2727053c309a7d">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.63 GB
+              (<a href="/admin/backups/69ed86c95d3c6f0469e1a7bf/download">download</a>)
+</td>        <td>pre-NC cd120 redistricting and MS-hosted email tagging</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 25, 2026 at 11:30pm EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 25, 2026 at 11:41pm EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69ed86c95d3c6f0469e1a7bf">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.63 GB
+              (<a href="/admin/backups/69eb3ae18801a104b159cb79/download">download</a>)
+</td>        <td>2026-04-24 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 24, 2026 at 5:41am EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 24, 2026 at 5:53am EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69eb3ae18801a104b159cb79">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.63 GB
+              (<a href="/admin/backups/69e457d88d777d05827c3f03/download">download</a>)
+</td>        <td>pre-NC cd120 redistricting</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 19, 2026 at 12:19am EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 19, 2026 at 12:31am EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69e457d88d777d05827c3f03">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.63 GB
+              (<a href="/admin/backups/69e1d79ca3774505c8aa1d31/download">download</a>)
+</td>        <td>2026-04-17 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 17, 2026 at 2:47am EDT">4 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 17, 2026 at 2:59am EDT">4 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69e1d79ca3774505c8aa1d31">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.62 GB
+              (<a href="/admin/backups/69d8a8497b5ec20577e31eb5/download">download</a>)
+</td>        <td>2026-04-10 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 10, 2026 at 3:35am EDT">5 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 10, 2026 at 3:43am EDT">5 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69d8a8497b5ec20577e31eb5">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.61 GB
+              (<a href="/admin/backups/69cf653dbf96ea04e568a3c4/download">download</a>)
+</td>        <td>2026-04-03 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Apr 3, 2026 at 2:59am EDT">5 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Apr 3, 2026 at 3:10am EDT">5 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69cf653dbf96ea04e568a3c4">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.61 GB
+              (<a href="/admin/backups/69c68ee30d39f60589b3069b/download">download</a>)
+</td>        <td>2026-03-27 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Mar 27, 2026 at 10:06am EDT">5 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Mar 27, 2026 at 10:17am EDT">5 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69c68ee30d39f60589b3069b">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.59 GB
+              (<a href="/admin/backups/69b3c095816b7305e9d3d86f/download">download</a>)
+</td>        <td>2026-03-13 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Mar 13, 2026 at 3:45am EDT">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Mar 13, 2026 at 3:56am EDT">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69b3c095816b7305e9d3d86f">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.59 GB
+              (<a href="/admin/backups/69afdd748cd34f05e4db670c/download">download</a>)
+</td>        <td>2026-03-10 snapshot for admin audit</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Mar 10, 2026 at 4:59am EDT">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Mar 10, 2026 at 5:10am EDT">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69afdd748cd34f05e4db670c">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.58 GB
+              (<a href="/admin/backups/69ad332ed6a7810545164640/download">download</a>)
+</td>        <td>pre-MO cd120 redistricting</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Mar 8, 2026 at 4:28am EDT">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Mar 8, 2026 at 4:40am EDT">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69ad332ed6a7810545164640">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.58 GB
+              (<a href="/admin/backups/69aa875409c36604bafd47ce/download">download</a>)
+</td>        <td>2026-03-06 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Mar 6, 2026 at 2:50am EST">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Mar 6, 2026 at 3:01am EST">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69aa875409c36604bafd47ce">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.58 GB
+              (<a href="/admin/backups/69a14bb09f54ee05fd2404f1/download">download</a>)
+</td>        <td>2026-02-27 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 27, 2026 at 2:45am EST">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 27, 2026 at 2:56am EST">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69a14bb09f54ee05fd2404f1">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.57 GB
+              (<a href="/admin/backups/699ab55d74a73304b6196708/download">download</a>)
+</td>        <td>admin audit report enhancement</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 22, 2026 at 2:50am EST">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 22, 2026 at 3:01am EST">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/699ab55d74a73304b6196708">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.57 GB
+              (<a href="/admin/backups/699811550c4948063fa76ffa/download">download</a>)
+</td>        <td>2026-02-20 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 20, 2026 at 2:46am EST">6 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 20, 2026 at 2:57am EST">6 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/699811550c4948063fa76ffa">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer</td>
+        <td>
+            2.56 GB
+              (<a href="/admin/backups/698eaf14588e8c044c705318/download">download</a>)
+</td>        <td>2026-02-13 weekly snapshot (State-ZIP integrity checks)</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 12, 2026 at 11:56pm EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 13, 2026 at 12:08am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/698eaf14588e8c044c705318">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.55 GB
+              (<a href="/admin/backups/6985a639cd26e0041af8577c/download">download</a>)
+</td>        <td>2026-02-06 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 6, 2026 at 3:28am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 6, 2026 at 3:39am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6985a639cd26e0041af8577c">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer Jr</td>
+        <td>
+            2.54 GB
+              (<a href="/admin/backups/697f16fbeb998c0610db43a4/download">download</a>)
+</td>        <td>tag and filter hunting</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Feb 1, 2026 at 4:03am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Feb 1, 2026 at 4:11am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/697f16fbeb998c0610db43a4">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.55 GB
+              (<a href="/admin/backups/697c5ac449f387060bd92d9b/download">download</a>)
+</td>        <td>2026-01-30 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 30, 2026 at 2:16am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 30, 2026 at 2:27am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/697c5ac449f387060bd92d9b">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.55 GB
+              (<a href="/admin/backups/6979c4254f4b3204cae0a517/download">download</a>)
+</td>        <td>2026-01-28 mid-week snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 28, 2026 at 3:09am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 28, 2026 at 3:19am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6979c4254f4b3204cae0a517">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>NationBuilder Support</td>
+        <td>
+            2.55 GB
+              (<a href="/admin/backups/6978651dea7f5905b79147ff/download">download</a>)
+</td>        <td></td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 27, 2026 at 2:11am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 27, 2026 at 2:20am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6978651dea7f5905b79147ff">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.54 GB
+              (<a href="/admin/backups/6973275beaf2ef047b04bc1b/download">download</a>)
+</td>        <td>2026-01-23 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 23, 2026 at 2:46am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 23, 2026 at 2:57am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6973275beaf2ef047b04bc1b">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer Jr</td>
+        <td>
+            2.54 GB
+              (<a href="/admin/backups/69726270681406056fd92110/download">download</a>)
+</td>        <td>looking for forbidden tag touchers</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 22, 2026 at 12:46pm EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 22, 2026 at 12:57pm EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/69726270681406056fd92110">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.55 GB
+              (<a href="/admin/backups/6969edfe5b73fd0538988bfb/download">download</a>)
+</td>        <td>2026-01-16 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 16, 2026 at 2:51am EST">7 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 16, 2026 at 3:02am EST">7 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6969edfe5b73fd0538988bfb">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Cliff Stuehmer Jr</td>
+        <td>
+            2.52 GB
+              (<a href="/admin/backups/696379d167b950063faa49b6/download">download</a>)
+</td>        <td>checking email address domains for protection.outlook.com</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 11, 2026 at 5:22am EST">8 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 11, 2026 at 5:33am EST">8 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/696379d167b950063faa49b6">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.52 GB
+              (<a href="/admin/backups/6960b36c9dbc8f0475cd0cdc/download">download</a>)
+</td>        <td>2026-01-09 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 9, 2026 at 2:51am EST">8 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 9, 2026 at 3:01am EST">8 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6960b36c9dbc8f0475cd0cdc">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>NationBuilder Support</td>
+        <td>
+            2.51 GB
+              (<a href="/admin/backups/695c2525f4048f0411b977a5/download">download</a>)
+</td>        <td></td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 5, 2026 at 3:55pm EST">8 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 5, 2026 at 4:06pm EST">8 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/695c2525f4048f0411b977a5">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
+        <td>Shari Temple</td>
+        <td>
+            2.51 GB
+              (<a href="/admin/backups/6957a36bc2ffed050a6aa2ec/download">download</a>)
+</td>        <td>2026-01-02 weekly snapshot</td>
+        <td>
+          <span data-tooltip="true" class="timeago" title="Jan 2, 2026 at 5:52am EST">8 months ago</span>
+</td>        <td>
+            <span data-tooltip="true" class="timeago" title="Jan 2, 2026 at 6:03am EST">8 months ago</span>
+</td>        <td></td>        <td class="table-row-actions">
+            <div class="action-menu">
+              <div class="dropdown">
+                <button class="btn btn-link dropdown-icon-only dropdown-toggle " type="button" id="" data-offset="-3,0" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Actions"></button>
+                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="">
+                  <a data-method="delete" rel="nofollow" data-confirm="Are you sure?" data-behavior="delete" class="dropdown-item" href="/admin/backups/6957a36bc2ffed050a6aa2ec">Delete this snapshot?</a>
+                </div>
+              </div>
+            </div>
+</td></tr><tr>        <td></td>
