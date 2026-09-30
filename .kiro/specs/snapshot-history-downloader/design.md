@@ -254,6 +254,56 @@ Key design points:
   set.
 - **Dependency.** Reading the `.xlsx` requires `openpyxl`.
 
+### How the country-code table was built
+
+`membership_country` in the snapshot data is an opaque numeric code (e.g.
+`83`), not a country name. Nothing in the snapshots maps a code to a name, and
+no public NationBuilder reference table could be verified, so the
+`COUNTRY_CODES` map was **reverse-engineered from the project's own data**
+rather than assumed. The method:
+
+1. Run the matcher once with an empty (or partial) `COUNTRY_CODES` map. For
+   every matched donation we then have two facts side by side: the donation
+   record's human-readable `Donor country` text (from the `.xlsx`) and the
+   matched member's numeric `membership_country` code (from the snapshot).
+2. Group those pairs by code. Because a member's donation-file country and
+   their membership country agree in practice, each numeric code lined up with
+   a single, consistent country name across all the donations that used it,
+   giving an unambiguous code -> name mapping for every code present in the
+   data.
+3. Cross-check the result against NationBuilder's alphabetical country ordering
+   as a sanity test (e.g. Germany=83, United Kingdom=235, United States=236,
+   which fit an alphabetical 1-based index), and record the verified pairs in
+   `COUNTRY_CODES`.
+4. Keep the mapping honest going forward: any code **not** in the table is
+   emitted as `country code <n> (unknown)` and the run prints the set of
+   unmapped codes, so a new code is surfaced explicitly instead of being
+   guessed or silently mislabeled. Extending the table is a matter of adding
+   the newly surfaced code once its country is confirmed the same way.
+
+This is why the map is data-derived and self-verifying rather than a hard-coded
+guess, and why the code deliberately refuses to invent a name for an unknown
+code.
+
+### Other build-time details encoded in the matcher
+
+- **Excel date cells.** The `Date` column arrives either as a real
+  `datetime`/`date` object or as text with a non-breaking space between the
+  date and time (`2024-07-01\xa004:49:00`). `parse_donation_date` normalizes
+  the non-breaking space, takes the leading date token, and tries
+  `%Y-%m-%d`, `%m/%d/%Y`, and `%d/%m/%Y` so mixed formats all resolve to a
+  plain date (the time element is intentionally dropped).
+- **Workbook read mode.** The `.xlsx` is opened `read_only=True,
+  data_only=True` so openpyxl streams rows without loading the whole workbook
+  and returns computed cell values rather than formulas.
+- **Large CSV fields.** `custom_values` hstore blobs can be very large, so the
+  matcher raises `csv.field_size_limit` to 50 MB; the default limit would raise
+  `field larger than field limit` on some rows.
+- **Early stop.** `load_membership_countries` tracks the set of still-wanted
+  ids for a snapshot and breaks out of the row scan as soon as all of them are
+  found, avoiding a full pass over a ~160 MB CSV when the wanted ids appear
+  early.
+
 ## Portability and machine migration
 
 The project was originally built on Windows, ported to macOS, and is now

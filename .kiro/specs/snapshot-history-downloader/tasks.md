@@ -102,18 +102,28 @@
   - _Requirements: 9.*, 10.*, 12.1, 12.2_
 
 - [x] 12c. Implement donation-to-member country matching (`donor_match.py`)
-  - Read `donations/24to26_donationstrial.xlsx`; skip blank donor ids; strip the
-    time from the donation date; capture amount and the donation record's own
-    donor country (`country_from_donation_file`).
+  - Read `donations/24to26_donationstrial.xlsx` with openpyxl
+    (`read_only`/`data_only`); skip blank donor ids; normalize the `Date` cell
+    (real datetime or text with a non-breaking space; multiple date formats)
+    down to a plain date; capture amount and the donation record's own donor
+    country (`country_from_donation_file`).
   - Match each transaction to the closest-dated signups snapshot (ties -> earlier)
-    and record the snapshot filename; parse each needed CSV once, extracting
-    `membership_country` from the `custom_values` hstore only for wanted ids.
-  - Convert codes to names via a `COUNTRY_CODES` table derived and verified from
-    the project's own data; emit `country code <n> (unknown)` for unmapped codes
-    and `id not found in signup` when the donor id is absent from the snapshot.
+    and record the snapshot filename. Two-pass design: group wanted donor ids by
+    their chosen snapshot, then parse each needed CSV at most once, extracting
+    `membership_country` from the `custom_values` hstore only for wanted ids and
+    stopping early once all are found. Raise `csv.field_size_limit` to 50 MB for
+    the large hstore fields.
+  - Build the `COUNTRY_CODES` map by reverse-engineering it from the data:
+    run the matcher, pair each donation's known `Donor country` name with the
+    matched member's numeric `membership_country` code, confirm each code maps
+    to a single consistent name, and cross-check against NationBuilder's
+    alphabetical country order. Emit `country code <n> (unknown)` for any
+    unmapped code (and print the unmapped set) rather than guessing; emit
+    `id not found in signup` when the donor id is absent from the snapshot.
   - Write `donor_match.csv` (`donation date, nb donor id, amount,
-    country_from_donation_file, country_from_signup, snapshot_file`). Verified
-    end to end: 1,934 rows, all codes in this dataset mapped, counts reconcile.
+    country_from_donation_file, country_from_signup, snapshot_file`).
+  - Verified end to end on Windows (pg16 machine): 1,960 transactions read,
+    26 blank ids skipped, 1,865 matched, 69 unmatched, no unmapped codes.
   - _Requirements: 11.1-11.7_
 
 - [x] 12d. Add README and finalize repo portability
